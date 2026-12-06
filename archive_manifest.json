@@ -1,0 +1,14 @@
+{
+  "source_runs": {
+    "full_model": "/home/dell/jiaxing/bby/GSE213688/results/E87_full_model/20261206_151259",
+    "ablation": "/home/dell/jiaxing/bby/GSE213688/results/E88_full_ablation/20261206_153442",
+    "efficiency": "/home/dell/jiaxing/bby/GSE213688/results/E89_efficiency",
+    "molecular_audit": "/home/dell/jiaxing/bby/GSE213688/results/E86_end_to_end/20261206_141030",
+    "extended_ablation": "/home/dell/jiaxing/bby/GSE213688/results/extended_ablation/full_suite"
+  },
+  "extended_conditions": 144,
+  "extended_complete_conditions": 101,
+  "plot_data_in_compact": false,
+  "raw_inputs_in_full": false,
+  "note": "verified_ubuntu_tables contains original precision; console tables are provenance copies only."
+}

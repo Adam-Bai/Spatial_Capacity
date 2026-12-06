@@ -1,0 +1,16 @@
+Method,Dataset,K,PublishedARI,PublishedNMI,PublicationDOI,SourceTableOrFigure,ReproducedARI,ReproducedNMI,WallSeconds,CPUSeconds,GPUSeconds,PeakRSS_MB,Status
+stACN,BRCA1,20,,,,,,,,,,,Pending verification
+SGFST,BRCA1,20,,,,,,,,,,,Pending verification
+SpatialGEO,BRCA1,20,,,,,,,,,,,Pending verification
+GraphST,BRCA1,20,,,,,,,,,,,Pending verification
+BANKSY,BRCA1,20,,,,,,,,,,,Pending verification
+STAGATE,BRCA1,20,,,,,,,,,,,Pending verification
+SpaGCN,BRCA1,20,,,,,,,,,,,Pending verification
+DeepST,BRCA1,20,,,,,,,,,,,Pending verification
+STAIG,BRCA1,20,,,,,,,,,,,Pending verification
+spCLUE,BRCA1,20,,,,,,,,,,,Pending verification
+Spatial-MGCN,BRCA1,20,,,,,,,,,,,Pending verification
+MNMST,BRCA1,20,,,,,,,,,,,Pending verification
+SiDMGF,BRCA1,20,,,,,,,,,,,Pending verification
+stHGCL,BRCA1,20,,,,,,,,,,,Pending verification
+TRACER,BRCA1,20,,,,,,,,,,,Pending verification

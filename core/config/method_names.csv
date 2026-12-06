@@ -1,0 +1,18 @@
+OriginalMethod,DisplayMethod
+E76_AnchorSequential,SpatialCapacity-Full
+Full,SpatialCapacity-Full
+NoGrowth,SpatialCapacity-Lite
+Uniform8,Uniform Capacity
+NativeDynamic,Native Dynamic Capacity
+NoCovariance,Without Covariance Correction
+LikelihoodCov,Likelihood-based Covariance
+NoCorrection,Without Spatial Correction
+NoFinalHR,Without Final Posterior Fusion
+NoGradient,Without Spatial Gradient
+NoScGPT,Without scGPT
+CrossBank,Reference-guided Capacity Ensemble
+RefUniform,Relational Covariance Selection
+UniformGrow_HR,Balanced Capacity Expansion
+OriginalHR,Initial Posterior Fusion
+RawMulti8,Multiscale RNA
+Hybrid16,Molecular Reference

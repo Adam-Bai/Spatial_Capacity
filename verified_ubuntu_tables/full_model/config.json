@@ -1,0 +1,18 @@
+{
+  "data": "/home/dell/jiaxing/bby/GSE213688/data/external/BRCA1",
+  "scgpt": "/home/dell/jiaxing/bby/GSE213688/results/E13_scgpt_brca1/BRCA1_20261126_125037/rna_embeddings.npz",
+  "K": 20,
+  "N": 3798,
+  "mean_budget": 160,
+  "grow_budget": 300,
+  "covariance_rank_budget": 20,
+  "seed": [
+    42,
+    123,
+    2026
+  ],
+  "label_column": "fine_annot_type",
+  "lambda": 0.5,
+  "flip_cap": 200,
+  "source": "E14/E30/E35/E36/E37/E40/E41/E42/E44/E45/E68/E75/E76"
+}

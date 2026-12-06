@@ -1,0 +1,3 @@
+# Console-derived summary tables
+
+Extracted from the supplied Ubuntu console log `original_console.log`. The same table was printed twice: 288 parsed rows, 144 unique experiment conditions after exact deduplication. Numeric precision is limited to the six decimals displayed in the log. Missing metrics remain missing. These are NOT the original full-precision CSVs. Per-run records, actual budgets, masks and predictions were not present in this log. The frontier Pareto table uses *target* budget only for conditions marked valid. The Ubuntu collector separately archives the original outputs; use those for manuscript figures and full-precision statistics.

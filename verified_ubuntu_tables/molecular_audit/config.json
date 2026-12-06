@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    42,
+    123,
+    314,
+    1618,
+    2026,
+    2718
+  ],
+  "protocols": [
+    "split"
+  ],
+  "K": 20,
+  "initial_dim": 16,
+  "min_dim": 4,
+  "rounds": 4,
+  "radius": 10,
+  "survival_floor": 0.25,
+  "shuffle_replicates": 3,
+  "training_source": "scripts/E67_free_capacity.py",
+  "search_source": "scripts/E80_exact_support.py"
+}

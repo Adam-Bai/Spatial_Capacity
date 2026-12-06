@@ -1,0 +1,41 @@
+{
+  "algorithm": "/home/dell/jiaxing/bby/GSE213688/SpatialCapacity_ablation/frozen_spatialcapacity.py",
+  "algorithm_sha256": "2820a65bb9e50958ae3b8730f7b14539123f6120823afa0998b0cf3f7ca49abc",
+  "reference": "/home/dell/jiaxing/bby/GSE213688/results/E87_full_model/20261206_151259",
+  "config": {
+    "data": "/home/dell/jiaxing/bby/GSE213688/data/external/BRCA1",
+    "scgpt": "/home/dell/jiaxing/bby/GSE213688/results/E13_scgpt_brca1/BRCA1_20261126_125037/rna_embeddings.npz",
+    "K": 20,
+    "N": 3798,
+    "mean_budget": 160,
+    "grow_budget": 300,
+    "covariance_rank_budget": 20,
+    "seed": [
+      42,
+      123,
+      2026
+    ],
+    "label_column": "fine_annot_type",
+    "lambda": 0.5,
+    "flip_cap": 200,
+    "source": "E14/E30/E35/E36/E37/E40/E41/E42/E44/E45/E68/E75/E76"
+  },
+  "groups": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "repeats": 10,
+  "threads": 4,
+  "smoke": false
+}
